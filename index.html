@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Basmala ♡</title>
+<style>
+
+:root{--pink:#f6b8ca;--rose:#b94d70;--cream:#fff4ed}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif;color:var(--cream)}
+body{min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 38%,#52283f 0%,#281927 48%,#130f1c 100%);padding:34px 18px 64px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#ffe4ed .7px,transparent .7px);background-size:23px 23px}
+.wrap{width:min(1120px,100%);text-align:center;position:relative;z-index:1;margin:0 auto}
+.kicker{letter-spacing:.32em;text-transform:uppercase;font:11px Arial,sans-serif;color:#f2b5c8;margin-bottom:8px;animation:fade 1.2s both}
+h1{font-weight:normal;font-size:clamp(32px,5.5vw,60px);line-height:1.1;margin:8px 0 2px;color:#fff0f2;text-shadow:0 5px 28px #e68aaa55}
+.sub{font-style:italic;color:#e9b9c8;font-size:18px;margin:12px 0 0}
+.stage{height:560px;width:100%;max-width:900px;margin:18px auto 30px;position:relative;display:flex;align-items:center;justify-content:center;overflow:visible}
+.glow{position:absolute;width:65%;height:70%;border-radius:50%;background:#f08caf24;filter:blur(55px);animation:pulse 5s ease-in-out infinite}
+.bouquet{display:block;position:relative;z-index:2;width:auto;height:auto;max-height:540px;max-width:min(90%,520px);object-fit:contain;filter:drop-shadow(0 22px 35px #09050b88);animation:arrive 1.8s cubic-bezier(.2,.8,.2,1) both,breathe 5s 1.8s ease-in-out infinite;transform-origin:50% 80%}
+.petal{position:absolute;z-index:3;width:13px;height:20px;border-radius:90% 10% 90% 10%;background:linear-gradient(145deg,#ffdbe6,#d66d91);opacity:0;box-shadow:0 0 12px #ffc2d477;animation:drift var(--d) linear infinite;animation-delay:var(--delay)}
+.message{position:relative;z-index:4;max-width:900px;width:100%;margin:0 auto;padding:36px 46px 34px;border:1px solid #f4c5d344;border-radius:24px;background:linear-gradient(135deg,#fff8f00d,#f5a9c00c);box-shadow:0 16px 55px #08050b55;backdrop-filter:blur(8px);animation:fade 1.5s .4s both}
+.message p{font-size:clamp(16px,2vw,19px);line-height:1.75;color:#f7e8e8;margin:0 0 17px}
+.message strong{color:#ffc5d6;font-weight:normal;font-style:italic}
+.line{height:1px;width:90px;background:linear-gradient(90deg,transparent,#e7a0b9,transparent);margin:22px auto}
+.signoff{font-style:italic;color:#f5c1d0;font-size:18px;margin-bottom:8px!important}
+.signature{font-size:35px;color:#ffe3eb;text-shadow:0 0 20px #ee8dad88;margin:0!important}
+.heart{display:inline-block;color:#f5a7c1;animation:beat 1.7s ease-in-out infinite}
+@keyframes arrive{from{opacity:0;transform:translateY(35px) scale(.9)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes breathe{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-9px) rotate(.6deg)}}
+@keyframes pulse{0%,100%{transform:scale(.88);opacity:.55}50%{transform:scale(1.08);opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes drift{0%{opacity:0;transform:translate3d(0,70px,0) rotate(0)}12%{opacity:.8}85%{opacity:.65}100%{opacity:0;transform:translate3d(var(--sway),-520px,0) rotate(420deg)}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+@media(max-width:700px){
+ body{padding:25px 13px 42px}
+ .stage{height:440px;margin:14px auto 24px}
+ .bouquet{max-height:420px;max-width:94%}
+ .message{padding:25px 20px}
+ .message p{line-height:1.65}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+</style></head>
+<body><main class="wrap">
+<div class="kicker">A little something made with love</div>
+<h1>To Basmala, My Sweet Girl <span class="heart">♡</span></h1>
+<div class="sub">A bouquet just for you</div>
+<section class="stage" aria-label="Animated pink lotus bouquet">
+<div class="glow"></div>
+<img class="bouquet" src="lotus-bouquet.png" alt="A lush bouquet of pink lotus flowers wrapped with a pink ribbon">
+</section>
+<section class="message">
+<p>You make ordinary days feel special, and your smile has a way of making everything a little brighter.</p>
+<p><strong>You're my favorite little happiness, my sweetest thought, and my beautiful reason to smile.</strong></p>
+<p>My sweet girl, I hope you always stay happy, achieve every dream you have, and never stop shining in your own special way.</p>
+<p>And if I could give you one thing in this world, it would be the ability to see yourself through my eyes, so you could understand just how special you are to me.</p>
+<div class="line"></div>
+<p><strong>A thousand lotus flowers for one beautiful soul.</strong></p>
+<p>Every flower in this bouquet is here to remind you that you deserve all the beautiful things life has to offer. <span class="heart">♥</span></p>
+<div class="line"></div>
+<p class="signoff">With all my love,</p>
+<p class="signature">يويي ♡</p>
+</section></main>
+<script>
+const stage=document.querySelector('.stage');
+for(let i=0;i<22;i++){const p=document.createElement('i');p.className='petal';p.style.left=(5+Math.random()*90)+'%';p.style.top=(55+Math.random()*40)+'%';p.style.setProperty('--d',(9+Math.random()*12)+'s');p.style.setProperty('--delay',(-Math.random()*20)+'s');p.style.setProperty('--sway',(-70+Math.random()*140)+'px');stage.appendChild(p)}
+</script></body></html>
